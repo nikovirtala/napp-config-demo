@@ -18,26 +18,26 @@ importers:
         specifier: ^8.10.165
         version: 8.10.165
       aws-cdk-lib:
-        specifier: ^2.278.0
+        specifier: ^2.201.0
         version: 2.278.0(constructs@10.8.1)
       constructs:
         specifier: ^10.8.1
         version: 10.8.1
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.10
+        specifier: ^2.5
         version: 2.6.10
       '@nikovirtala/projen-constructs':
         specifier: ^0.5.21
         version: 0.5.21(@mrgrain/cdk-esbuild@5.8.5(aws-cdk-lib@2.278.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.32(constructs@10.8.1))
       '@types/node':
-        specifier: ^26.6.12
+        specifier: ^26
         version: 26.6.12
       '@vitest/coverage-v8':
-        specifier: ^5.1.2
+        specifier: ^5
         version: 5.1.2(vitest@5.1.2)
       aws-cdk:
-        specifier: ^2.1150.0
+        specifier: ^2
         version: 2.1150.0
       esbuild:
         specifier: ^0.28.2
@@ -49,7 +49,7 @@ importers:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
-        specifier: ^5.1.2
+        specifier: ^5
         version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15))
 
 packages:
