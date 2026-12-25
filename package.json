@@ -29,19 +29,19 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5",
-    "@nikovirtala/projen-constructs": "^0.5.21",
+    "@nikovirtala/projen-constructs": "^0.5.22",
     "@types/node": "^26",
     "@vitest/coverage-v8": "^5",
     "aws-cdk": "^2",
     "esbuild": "^0.28.2",
-    "projen": "^0.105.24",
+    "projen": "^0.105.46",
     "typescript": "6.0.3",
     "vitest": "^5"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1185.0",
-    "@aws-sdk/util-dynamodb": "^3.996.9",
-    "@types/aws-lambda": "^8.10.164",
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/util-dynamodb": "^3.996.11",
+    "@types/aws-lambda": "^8.10.166",
     "aws-cdk-lib": "^2.201.0",
     "constructs": "^10.8.1"
   },
